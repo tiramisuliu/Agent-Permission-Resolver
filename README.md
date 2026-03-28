@@ -66,6 +66,20 @@ First match wins. Within a tier, DENY beats ASK beats ALLOW.
 | `1` | DENY |
 | `2` | ASK or NO_MATCH |
 
+## Demos
+
+**Checking if `bash "rm -rf"` is allowed:**
+
+![Resolving permission for bash rm -rf](screenshot-examples/can-my-agent-bash-rm-rf.png)
+
+**Checking if `bash "git status"` is allowed:**
+
+![Resolving permission for bash git status](screenshot-examples/can-my-agent-bash-git-status.png)
+
+**Checking if reading from `src/components/App.tsx` is allowed:**
+
+![Resolving permission for read src](screenshot-examples/can-my-agent-read-src.png)
+
 ## Requirements
 
 Python 3.8+, no external dependencies.
